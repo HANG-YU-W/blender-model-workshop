@@ -1,0 +1,26 @@
+# Blender
+*.blend[0-9]*
+*.blend@
+*.blend~
+*.autosave
+blendcache_*/
+renders/
+cache/
+tmp/
+
+# Local work and references
+versions/
+checks/
+references/
+.session/
+.codex/
+.env
+.env.*
+*.lnk
+*.log
+*.zip
+*.7z
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
